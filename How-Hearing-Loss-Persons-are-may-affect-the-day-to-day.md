@@ -1,0 +1,9 @@
+In the current peoples are run to behind the advanced technologies and day to day, even every minute peoples was enjoyed their life. To completely opposite life style to surveying every day for example unable to hear the sound or hearing loss persons they could not hearable for around this world. They also like to live normal life and to hear for the sound to surrounding to him. Hearing loss persons are physically or emotionally shown for stress, depression, loneliness, reduced the job performance and physically and mentally also affected to their health. In this situation to be avoided for hearing aid centres, because hearing aid equipment was so helpful for all hearing loss persons. ADRO is one of the leading [Hearing aid centre in chennai](https://www.adrohearingaid.com/), in our concern faculties members are so kind to interact with hearing loss patient. And more over maximum of hearing aids are available in our concern more over each product so many varieties and colors are also available, for example ITC, Mini RIC, IIC, RIC, CIC, ITE. 
+![Hearing aid centre in chennai](https://www.adrohearingaid.com/wp-content/uploads/2015/07/unitron.jpg)
+Receiver In Canal (RIC) Hearing Aids
+In this type open fit hearing aid it use a plastic and the micro tube was extends the body, it main concept of very small size so soft tip sits inside into the ear canal without sealing it. In this hearing aid specialty is a very minute sounds are hearable and even own voice are also hearable.
+Mini Receiver In Canal (Mini RIC) Hearing Aids
+Mini RIC is our smallest receiver-in-canal hearing aid that allows for remote control functions via our exclusive Smartphone app. Control settings and volume with the small GO Remote.
+Completely in the Canal (CIC) Hearing Aids 
+Completely in the Canal is a smaller than the BTE and then even batteries also small, in these hearing aids are also more rigid which can make insertion into the ear canal easier.  
+
